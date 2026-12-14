@@ -1,5 +1,6 @@
 # MTA Discord Identity
 
+[![Use: Link Discord accounts to MTA](https://img.shields.io/badge/Use-Link%20Discord%20accounts%20to%20MTA-176B70?style=for-the-badge&labelColor=24283B&logo=discord&logoColor=white)](#quick-start)
 ![Platform: Multi Theft Auto](https://img.shields.io/badge/Platform-Multi%20Theft%20Auto-6D4292?style=for-the-badge&labelColor=24283B)
 [![Deployment: Self-hosted](https://img.shields.io/badge/Deployment-Self--hosted-176B70?style=for-the-badge&labelColor=24283B)](#quick-start)
 [![kofi: buy me a coffee](https://img.shields.io/badge/kofi-buy%20me%20a%20coffee-blue?style=for-the-badge)](https://ko-fi.com/itschase)
