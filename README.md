@@ -1,5 +1,9 @@
 # MTA Discord Identity
 
+![Platform: Multi Theft Auto](https://img.shields.io/badge/Platform-Multi%20Theft%20Auto-6D4292?style=for-the-badge&labelColor=24283B)
+[![Deployment: Self-hosted](https://img.shields.io/badge/Deployment-Self--hosted-176B70?style=for-the-badge&labelColor=24283B)](#quick-start)
+![Identity: Discord OAuth](https://img.shields.io/badge/Identity-Discord%20OAuth-315CA8?style=for-the-badge&labelColor=24283B&logo=discord&logoColor=white)
+
 A self-hosted identity and authorization bridge between Discord and any Multi Theft Auto gamemode.
 
 The project keeps three boundaries explicit:
