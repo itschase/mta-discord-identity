@@ -55,6 +55,18 @@ node scripts/validate-config.js config/service.example.json
 
 See [docs/DEPLOYMENT.md](docs/DEPLOYMENT.md) before exposing the service. The Discord protocol references used by the implementation are recorded in [docs/DISCORD_PROTOCOL_SOURCES.md](docs/DISCORD_PROTOCOL_SOURCES.md).
 
+## Integrator checklist
+
+| Layer | Verify before relying on it |
+| :--- | :--- |
+| **Identity service** | The local config validator and tests pass. Keep OAuth and installation secrets outside the checked-in config. |
+| **MTA resource** | The source test suite passes, then validate the actual resource in a test MTA server. The service contracts alone do not prove host-runtime conformance. |
+| **Host adapter** | A trusted server session maps to one opaque local account reference. Unlinked or stale grants do not grant permissions. |
+| **Restart and revocation** | Exercise both in staging. The current process-local store does not preserve links, challenges, or tickets across a service restart. |
+
+> [!IMPORTANT]
+> Start with an isolated host adapter and test guild. For production prerequisites, follow the [deployment guide](docs/DEPLOYMENT.md) and check the [storage and conformance milestones](docs/MILESTONES.md).
+
 ## Design guarantees
 
 - Provider credentials and installation secrets are server-only.
